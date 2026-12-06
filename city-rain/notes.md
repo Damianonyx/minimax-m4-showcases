@@ -42,3 +42,20 @@ The full raw output of every round (thinking, text, usage and the raw SSE events
 - **Not verified here:** what the audio actually sounds like (a headless browser can't listen), multi-hour stability, the reduced-motion behaviour, and a full Lagos power-cut cycle (only part of one ran during the test).
 
 Screenshots: [`screenshot.png`](screenshot.png) (in-app, dragging on the rain layer) and [`screenshot-start.png`](screenshot-start.png) (start screen).
+
+## Demo video
+
+[`demo.mp4`](demo.mp4): 58 s, 1080×1920 (9:16 portrait), 30 fps, H.264 + AAC stereo, 14.6 MB.
+
+The video was recorded from the final `index.html` in headless Chromium, emulating a 405×720 phone screen at 2.67× pixel density. The picture is the browser's own screencast. The sound is the app's live Web Audio output, captured by a recording hook added in the test harness only (the app file is unchanged), with no music or edits added. There were no page errors during the recording.
+
+| Time | What happens |
+|---|---|
+| 0:00 | Start screen |
+| 0:04 | Tap to begin; sound fades in |
+| 0:11 | Drag up on the sky to bring the rain to 100% |
+| 0:18 | Controls → Scene → **3am Storm** |
+| 0:35 | **Light Just Came Back**: streetlights on, generator off |
+| 0:49 | **Rainy Season Downpour** |
+
+The lightning is random, so the takes vary: this one has a flash at about 0:06 and another at 0:52.
