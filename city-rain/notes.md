@@ -45,9 +45,9 @@ Screenshots: [`screenshot.png`](screenshot.png) (in-app, dragging on the rain la
 
 ## Demo video
 
-[`demo.mp4`](demo.mp4): 58 s, 1080×1920 (9:16 portrait), 30 fps, H.264 + AAC stereo, 14.6 MB.
+[`demo.mp4`](demo.mp4): 58 s, 1920×1080 (16:9 landscape), 30 fps, H.264 + AAC stereo, 16.9 MB.
 
-The video was recorded from the final `index.html` in headless Chromium, emulating a 405×720 phone screen at 2.67× pixel density. The picture is the browser's own screencast. The sound is the app's live Web Audio output, captured by a recording hook added in the test harness only (the app file is unchanged), with no music or edits added. There were no page errors during the recording.
+The video was recorded from the final `index.html` in headless Chromium, emulating a 720×405 landscape touch screen at 2.67× pixel density. The picture is the browser's own screencast. The sound is the app's live Web Audio output, captured by a recording hook added in the test harness only (the app file is unchanged), with no music or edits added. There were no page errors during the recording.
 
 | Time | What happens |
 |---|---|
@@ -58,4 +58,4 @@ The video was recorded from the final `index.html` in headless Chromium, emulati
 | 0:35 | **Light Just Came Back**: streetlights on, generator off |
 | 0:49 | **Rainy Season Downpour** |
 
-The lightning is random, so the takes vary: this one has a flash at about 0:06 and another at 0:52.
+The lightning is random, so the takes vary: this one has a flash at about 0:30, during 3am Storm.
